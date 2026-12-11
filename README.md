@@ -5,6 +5,8 @@ A small text editor written from scratch in C.
 > **Warning:** this is very rough. It is a pet project for learning, not a
 > usable editor. Expect crashes, missing features and bugs.
 
+![VarED editing its own source](docs/screenshot.png)
+
 ## Platform
 
 Linux only for now. Windowing and input go through SDL2, so it should run on
